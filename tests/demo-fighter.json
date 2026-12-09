@@ -1,0 +1,52 @@
+{
+  "name": "Mara Voss",
+  "cls": "fighter",
+  "race": "human",
+  "background": "acolyte",
+  "level": 3,
+  "method": "standard",
+  "abilities": {
+    "str": 15,
+    "dex": 13,
+    "con": 14,
+    "int": 8,
+    "wis": 12,
+    "cha": 10
+  },
+  "choices": {
+    "race/language": [
+      "dwarvish"
+    ],
+    "background/language": [
+      "elvish",
+      "goblin"
+    ],
+    "class/proficiency/0": [
+      "skill-athletics",
+      "skill-perception"
+    ],
+    "class/equipment/0": [
+      "chain-mail"
+    ],
+    "class/equipment/1": [
+      "0"
+    ],
+    "class/equipment/1/0/0": [
+      "longsword"
+    ],
+    "class/equipment/2": [
+      "0"
+    ],
+    "class/equipment/3": [
+      "explorers-pack"
+    ],
+    "background/equipment/0": [
+      "amulet"
+    ],
+    "srd51:feature:fighter-fighting-style/subfeature_options": [
+      "fighter-fighting-style-protection"
+    ]
+  },
+  "subrace": "",
+  "subclass": "champion"
+}

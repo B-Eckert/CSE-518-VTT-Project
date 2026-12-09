@@ -1,0 +1,1 @@
+{"name":"518-vtt-prototype","version":"0.3.0","private":true,"type":"module","scripts":{"dev":"python server.py","test":"python -m unittest discover -s tests -v"}}

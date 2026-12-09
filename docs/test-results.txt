@@ -1,0 +1,55 @@
+setUpClass (test_browser.Browser) ... skipped 'Chromium could not launch. Install it with python -m playwright install chromium, or set BTT_CHROMIUM.'
+test_A14_A15_A18_creation_level_up_and_catalog (test_builder_http.BuilderHTTP.test_A14_A15_A18_creation_level_up_and_catalog) ... ok
+test_empty_campaign_and_statblock_import (test_builder_http.BuilderHTTP.test_empty_campaign_and_statblock_import) ... ok
+test_A14_all_races (test_data.DataTests.test_A14_all_races) ... ok
+test_A14_all_single_classes_start (test_data.DataTests.test_A14_all_single_classes_start) ... ok
+test_A14_grants (test_data.DataTests.test_A14_grants) ... ok
+test_A14_unresolved_choice_and_invalid_scores (test_data.DataTests.test_A14_unresolved_choice_and_invalid_scores) ... ok
+test_A15_all_classes_to_level_twenty (test_data.DataTests.test_A15_all_classes_to_level_twenty) ... ok
+test_A15_spent_slots_preserved (test_data.DataTests.test_A15_spent_slots_preserved) ... ok
+test_A15_subclass_asi_and_manual_grants (test_data.DataTests.test_A15_subclass_asi_and_manual_grants) ... ok
+test_A16_spell_configuration (test_data.DataTests.test_A16_spell_configuration) ... ok
+test_A18_catalog_provenance_and_edition (test_data.DataTests.test_A18_catalog_provenance_and_edition) ... ok
+test_A18_monster_import_and_actor_specific_override (test_data.DataTests.test_A18_monster_import_and_actor_specific_override) ... ok
+test_A01_A03_token_transform_and_actor_linkage (test_encounter.Encounter.test_A01_A03_token_transform_and_actor_linkage) ... ok
+test_A02_targets_scoped_by_user_and_scene (test_encounter.Encounter.test_A02_targets_scoped_by_user_and_scene) ... ok
+test_A04_hit_miss_and_critical (test_encounter.Encounter.test_A04_hit_miss_and_critical) ... ok
+test_A05_typed_damage_temp_hp (test_encounter.Encounter.test_A05_typed_damage_temp_hp) ... ok
+test_A06_A07_independent_saves_shared_damage (test_encounter.Encounter.test_A06_A07_independent_saves_shared_damage) ... ok
+test_A08_A09_area_overlap_tangent_rotations (test_encounter.Encounter.test_A08_A09_area_overlap_tangent_rotations) ... ok
+test_A11_A12_permissions_and_cast_preconditions (test_encounter.Encounter.test_A11_A12_permissions_and_cast_preconditions) ... ok
+test_A16_configurable_spell_settings (test_encounter.Encounter.test_A16_configurable_spell_settings) ... ok
+test_A17_decode_and_imgur_transport_contract (test_encounter.Encounter.test_A17_decode_and_imgur_transport_contract) ... ok
+test_A19_A20_hud_layers_and_gm_privacy (test_encounter.Encounter.test_A19_A20_hud_layers_and_gm_privacy) ... ok
+test_A21_initiative_order_and_round (test_encounter.Encounter.test_A21_initiative_order_and_round) ... ok
+test_A22_death_and_healing (test_encounter.Encounter.test_A22_death_and_healing) ... ok
+test_A23_A24_reaction_rechecks_and_timeout (test_encounter.Encounter.test_A23_A24_reaction_rechecks_and_timeout) ... ok
+test_A25_swept_entry_turn_shared_cap (test_encounter.Encounter.test_A25_swept_entry_turn_shared_cap) ... ok
+test_A26_distance_follow_and_expiry (test_encounter.Encounter.test_A26_distance_follow_and_expiry) ... ok
+test_A27_A28_dice_whispers_and_visibility (test_encounter.Encounter.test_A27_A28_dice_whispers_and_visibility) ... ok
+test_A29_personal_notes_and_handout (test_encounter.Encounter.test_A29_personal_notes_and_handout) ... ok
+test_approval_preserves_resources_until_accepted (test_encounter.Encounter.test_approval_preserves_resources_until_accepted) ... ok
+test_A09_area_preview_hides_secret_membership (test_transactions.Transactions.test_A09_area_preview_hides_secret_membership) ... ok
+test_A10_A12_concurrent_retries_and_undo (test_transactions.Transactions.test_A10_A12_concurrent_retries_and_undo) ... ok
+test_A17_A28_A29_protected_assets_and_whispers (test_transactions.Transactions.test_A17_A28_A29_protected_assets_and_whispers) ... ok
+test_A17_mocked_single_image_page_protocol (test_transactions.Transactions.test_A17_mocked_single_image_page_protocol) ... ok
+test_A24_timeout_continuation_is_persisted_once (test_transactions.Transactions.test_A24_timeout_continuation_is_persisted_once) ... ok
+test_A25_A26_retry_trigger_and_restore_ledger (test_transactions.Transactions.test_A25_A26_retry_trigger_and_restore_ledger) ... ok
+test_A30_campaign_playthrough (test_transactions.Transactions.test_A30_campaign_playthrough) ... ok
+test_passive_stats_and_resource_rest (test_transactions.Transactions.test_passive_stats_and_resource_rest) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 2.807s
+
+OK (skipped=1)
+✔ A02 replace, toggle, remove and ignore an empty hover (1.314095ms)
+✔ A13 single click, double click, modified double click and drag cancellation (0.363847ms)
+✔ dedicated statblock picker filters to monsters, preserves search, and imports the selected record (3.159697ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 87.197246

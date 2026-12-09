@@ -1,0 +1,17 @@
+{
+  "environment": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "processor": "AMD EPYC 9V74 80-Core Processor",
+  "python": "3.12.16",
+  "players": 6,
+  "tokens": 100,
+  "mapPixels": [
+    2048,
+    1365
+  ],
+  "network": "HTTP loopback",
+  "samples": 60,
+  "p50_ms": 16.6,
+  "p95_ms": 27.35,
+  "max_ms": 202.61,
+  "operation": "Move a token, including durable commit and response. Six independent clients poll once per second. Browser rendering and remote LAN latency are excluded."
+}
